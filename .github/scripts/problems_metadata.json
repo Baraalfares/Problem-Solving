@@ -1203,5 +1203,11 @@
     "difficulty": "Medium",
     "category": "Linked List / Two Pointers",
     "source": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/"
+  },
+  "binary-tree-diameter": {
+    "title": "Binary Tree Diameter",
+    "difficulty": "Easy",
+    "category": "Tree / Depth-First Search",
+    "source": "https://neetcode.io/problems/binary-tree-diameter/question"
   }
 }
