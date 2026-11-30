@@ -1191,5 +1191,11 @@
     "difficulty": "Easy",
     "category": "Array / Two Pointers",
     "source": "https://leetcode.com/problems/find-first-palindromic-string-in-the-array/"
+  },
+  "backspace-string-compare": {
+    "title": "Backspace String Compare",
+    "difficulty": "Easy",
+    "category": "Two Pointers / String",
+    "source": "https://leetcode.com/problems/backspace-string-compare/"
   }
 }
