@@ -1215,5 +1215,11 @@
     "difficulty": "Medium",
     "category": "Linked List / Two Pointers",
     "source": "https://leetcode.com/problems/swapping-nodes-in-a-linked-list/"
+  },
+  "add-two-numbers": {
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "category": "Linked List / Math",
+    "source": "https://leetcode.com/problems/add-two-numbers/"
   }
 }
