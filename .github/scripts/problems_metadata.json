@@ -1221,5 +1221,11 @@
     "difficulty": "Medium",
     "category": "Linked List / Math",
     "source": "https://leetcode.com/problems/add-two-numbers/"
+  },
+  "minimize-the-maximum-difference-of-pairs": {
+    "title": "Minimize the Maximum Difference of Pairs",
+    "difficulty": "Medium",
+    "category": "Array / Binary Search",
+    "source": "https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs/"
   }
 }
