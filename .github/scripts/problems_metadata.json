@@ -1245,5 +1245,11 @@
     "difficulty": "Medium",
     "category": "Linked List",
     "source": "https://leetcode.com/problems/reverse-linked-list-ii/"
+  },
+  "n-ary-tree-postorder-traversal": {
+    "title": "N-ary Tree Postorder Traversal",
+    "difficulty": "Easy",
+    "category": "Stack / Tree",
+    "source": "https://leetcode.com/problems/n-ary-tree-postorder-traversal/"
   }
 }
