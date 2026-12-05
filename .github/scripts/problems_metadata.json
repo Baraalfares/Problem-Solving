@@ -1257,5 +1257,11 @@
     "difficulty": "Easy",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/subtree-of-another-tree/"
+  },
+  "convert-sorted-array-to-binary-search-tree": {
+    "title": "Convert Sorted Array to Binary Search Tree",
+    "difficulty": "Easy",
+    "category": "Array / Divide and Conquer",
+    "source": "https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/"
   }
 }
