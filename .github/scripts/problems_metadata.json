@@ -1275,5 +1275,11 @@
     "difficulty": "Medium",
     "category": "Tree / Binary Search Tree",
     "source": "https://leetcode.com/problems/insert-into-a-binary-search-tree/"
+  },
+  "delete-node-in-a-bst": {
+    "title": "Delete Node in a BST",
+    "difficulty": "Medium",
+    "category": "Tree / Binary Search Tree",
+    "source": "https://leetcode.com/problems/delete-node-in-a-bst/"
   }
 }
