@@ -1269,5 +1269,11 @@
     "difficulty": "Easy",
     "category": "Array / Hash Table",
     "source": "https://leetcode.com/problems/unique-email-addresses/"
+  },
+  "insert-into-a-binary-search-tree": {
+    "title": "Insert into a Binary Search Tree",
+    "difficulty": "Medium",
+    "category": "Tree / Binary Search Tree",
+    "source": "https://leetcode.com/problems/insert-into-a-binary-search-tree/"
   }
 }
