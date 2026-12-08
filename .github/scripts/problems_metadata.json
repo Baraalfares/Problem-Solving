@@ -1281,5 +1281,17 @@
     "difficulty": "Medium",
     "category": "Tree / Binary Search Tree",
     "source": "https://leetcode.com/problems/delete-node-in-a-bst/"
+  },
+  "kth-smallest-integer-in-bst": {
+    "title": "Kth Smallest Integer in BST",
+    "difficulty": "Medium",
+    "category": "Tree / Depth-First Search",
+    "source": "https://neetcode.io/problems/kth-smallest-integer-in-bst/question"
+  },
+  "level-order-traversal-of-binary-tree": {
+    "title": "Binary Tree Level Order Traversal",
+    "difficulty": "Medium",
+    "category": "Tree / Breadth-First Search",
+    "source": "https://neetcode.io/problems/level-order-traversal-of-binary-tree/question"
   }
 }
