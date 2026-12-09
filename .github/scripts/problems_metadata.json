@@ -1317,5 +1317,11 @@
     "difficulty": "Medium",
     "category": "Hash Table / Tree",
     "source": "https://leetcode.com/problems/binary-tree-vertical-order-traversal/"
+  },
+  "binary-tree-longest-consecutive-sequence": {
+    "title": "Binary Tree Longest Consecutive Sequence",
+    "difficulty": "Medium",
+    "category": "Tree / Depth-First Search",
+    "source": "https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/"
   }
 }
