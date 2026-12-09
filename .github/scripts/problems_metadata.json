@@ -1311,5 +1311,11 @@
     "difficulty": "Easy",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/range-sum-of-bst/"
+  },
+  "binary-tree-vertical-order-traversal": {
+    "title": "Binary Tree Vertical Order Traversal",
+    "difficulty": "Medium",
+    "category": "Hash Table / Tree",
+    "source": "https://leetcode.com/problems/binary-tree-vertical-order-traversal/"
   }
 }
