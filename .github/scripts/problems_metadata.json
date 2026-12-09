@@ -1323,5 +1323,11 @@
     "difficulty": "Medium",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/binary-tree-longest-consecutive-sequence/"
+  },
+  "binary-tree-longest-consecutive-sequence-ii": {
+    "title": "Binary Tree Longest Consecutive Sequence II",
+    "difficulty": "Medium",
+    "category": "Tree / Depth-First Search",
+    "source": "https://leetcode.com/problems/binary-tree-longest-consecutive-sequence-ii/"
   }
 }
