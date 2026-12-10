@@ -1341,5 +1341,11 @@
     "difficulty": "Medium",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/"
+  },
+  "construct-string-from-binary-tree": {
+    "title": "Construct String from Binary Tree",
+    "difficulty": "Medium",
+    "category": "String / Tree",
+    "source": "https://leetcode.com/problems/construct-string-from-binary-tree/"
   }
 }
