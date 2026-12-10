@@ -1335,5 +1335,11 @@
     "difficulty": "Medium",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/validate-binary-search-tree/"
+  },
+  "count-good-nodes-in-binary-tree": {
+    "title": "Count Good Nodes in Binary Tree",
+    "difficulty": "Medium",
+    "category": "Tree / Depth-First Search",
+    "source": "https://leetcode.com/problems/count-good-nodes-in-binary-tree/"
   }
 }
