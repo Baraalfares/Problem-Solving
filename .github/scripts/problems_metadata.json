@@ -1353,5 +1353,11 @@
     "difficulty": "Medium",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/maximum-width-of-binary-tree/"
+  },
+  "count-univalue-subtrees": {
+    "title": "Count Univalue Subtrees",
+    "difficulty": "Medium",
+    "category": "Tree / Depth-First Search",
+    "source": "https://leetcode.com/problems/count-univalue-subtrees/"
   }
 }
