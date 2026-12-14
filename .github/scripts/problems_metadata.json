@@ -1383,5 +1383,11 @@
     "difficulty": "Medium",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/maximum-average-subtree/"
+  },
+  "find-leaves-of-binary-tree": {
+    "title": "Find Leaves of Binary Tree",
+    "difficulty": "Medium",
+    "category": "Tree / Depth-First Search",
+    "source": "https://leetcode.com/problems/find-leaves-of-binary-tree/"
   }
 }
