@@ -1395,5 +1395,11 @@
     "difficulty": "Medium",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/reverse-odd-levels-of-binary-tree/"
+  },
+  "lowest-common-ancestor-in-binary-search-tree": {
+    "title": "Lowest Common Ancestor of a Binary Search Tree",
+    "difficulty": "Medium",
+    "category": "Tree / Depth-First Search",
+    "source": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
   }
 }
