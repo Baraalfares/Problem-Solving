@@ -1401,5 +1401,11 @@
     "difficulty": "Medium",
     "category": "Tree / Depth-First Search",
     "source": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/"
+  },
+  "two-sum-bsts": {
+    "title": "Two Sum BSTs",
+    "difficulty": "Medium",
+    "category": "Two Pointers / Binary Search",
+    "source": "https://leetcode.com/problems/two-sum-bsts/"
   }
 }
