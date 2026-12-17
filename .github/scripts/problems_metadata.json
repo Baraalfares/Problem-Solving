@@ -1425,5 +1425,11 @@
     "difficulty": "Medium",
     "category": "Hash Table / Linked List",
     "source": "https://leetcode.com/problems/copy-list-with-random-pointer/"
+  },
+  "binary-tree-maximum-path-sum": {
+    "title": "Binary Tree Maximum Path Sum",
+    "difficulty": "Hard",
+    "category": "Dynamic Programming / Tree",
+    "source": "https://leetcode.com/problems/binary-tree-maximum-path-sum/"
   }
 }
