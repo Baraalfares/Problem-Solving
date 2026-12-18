@@ -1437,5 +1437,11 @@
     "difficulty": "Medium",
     "category": "Tree / Breadth-First Search",
     "source": "https://leetcode.com/problems/minimum-number-of-operations-to-sort-a-binary-tree-by-level/"
+  },
+  "serialize-and-deserialize-binary-tree": {
+    "title": "Serialize and Deserialize Binary Tree",
+    "difficulty": "Hard",
+    "category": "String / Tree",
+    "source": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
   }
 }
