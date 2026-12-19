@@ -9,7 +9,7 @@ import hashlib
 from functools import lru_cache
 from html import escape
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 REPO_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 DSA_DIR = os.path.join(REPO_ROOT, "Data Structures & Algorithms")
@@ -181,7 +181,10 @@ NEETCODE_ALIASES = {
     "longest-substring-without-duplicates": "longest-substring-without-repeating-characters",
     "linked-list-cycle-detection": "linked-list-cycle",
     "longest-repeating-substring-with-replacement": "longest-repeating-character-replacement",
-    "permutation-string": "permutation-in-string"
+    "permutation-string": "permutation-in-string",
+    "combinations-of-a-phone-number": "letter-combinations-of-a-phone-number",
+    "count-number-of-islands": "number-of-islands",
+    "search-for-word": "word-search",
 
 }
 
@@ -387,6 +390,14 @@ def find_all_problems():
 
     return problems
 
+def canonical_problem_slug(slug, meta):
+    source = urlparse(meta.get("source") or "")
+    match = re.match(r"^/problems/([^/]+)", source.path)
+    if source.hostname in {"leetcode.com", "www.leetcode.com"} and match:
+        slug = match.group(1)
+    return NEETCODE_ALIASES.get(slug, slug)
+
+
 def main():
     metadata = load_metadata()
     original_metadata = json.dumps(metadata, sort_keys=True)
@@ -396,22 +407,29 @@ def main():
     print(f"Total problems discovered across repository: {len(problems)}")
 
     problems_by_diff = {"Easy": [], "Medium": [], "Hard": [], "Pending": []}
+    unique_problems = {}
 
     for item in problems:
         slug = item["slug"]
         meta = resolve_metadata(item, metadata)
         diff = meta["difficulty"]
-
         title = item.get("readme_title") or meta.get("title", slug_to_title(slug))
-        category = meta.get("category", "Algorithms")
-
-        problems_by_diff[diff].append({
-            "slug": slug,
+        entry = {
+            "difficulty": diff,
             "title": title,
-            "category": category,
+            "category": meta.get("category", "Algorithms"),
             "folder_relpath": item["folder_relpath"],
             "sol_relpath": item["sol_relpath"]
-        })
+        }
+        # Prefer verified difficulty and a solution link. On ties, keep the
+        # first entry; the hand-organized folders are scanned before sync folders.
+        priority = (diff != "Pending", bool(item["sol_relpath"]))
+        key = canonical_problem_slug(slug, meta)
+        if key not in unique_problems or priority > unique_problems[key][0]:
+            unique_problems[key] = (priority, entry)
+
+    for _, entry in unique_problems.values():
+        problems_by_diff[entry["difficulty"]].append(entry)
 
     if json.dumps(metadata, sort_keys=True) != original_metadata:
         save_metadata(metadata)

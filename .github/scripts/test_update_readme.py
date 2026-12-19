@@ -127,6 +127,32 @@ class DifficultyTests(unittest.TestCase):
                 self.assertEqual(len(list((root / "assets/readme").glob("overview-*.svg"))), 1)
                 self.assertEqual(json.loads(metadata.read_text())["eating-bananas"]["difficulty"], "Medium")
 
+    def test_synced_copy_counts_once_even_with_a_different_slug(self):
+        items = [
+            {"slug": "count-number-of-islands", "folder_relpath": "manual/islands",
+             "sol_relpath": "manual/islands/submission.cpp"},
+            {"slug": "number-of-islands", "folder_relpath": "0200-number-of-islands",
+             "sol_relpath": "0200-number-of-islands/solution.cpp"},
+        ]
+        verified = {"title": "Number of Islands", "difficulty": "Medium",
+                    "source": "https://leetcode.com/problems/number-of-islands/"}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            readme = root / "README.md"
+            overview = root / "assets/overview.svg"
+            with patch.multiple(generator, README_PATH=str(readme), OVERVIEW_PATH=overview,
+                                METADATA_PATH=str(root / "metadata.json")), \
+                    patch.object(generator, "find_all_problems", return_value=items), \
+                    patch.object(generator, "write_pattern_cards", return_value=""), \
+                    patch.object(generator, "fetch_problem_info", side_effect=[None, verified]):
+                generator.main()
+                text = readme.read_text()
+                self.assertIn("Browse all 1 solutions", text)
+                self.assertIn("Medium (1 Problems)", text)
+                self.assertIn("0200-number-of-islands/solution.cpp", text)
+                self.assertNotIn("manual/islands/submission.cpp", text)
+                self.assertNotIn("awaiting difficulty", text)
+
 
 if __name__ == "__main__":
     unittest.main()
