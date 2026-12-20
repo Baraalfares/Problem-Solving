@@ -1443,5 +1443,11 @@
     "difficulty": "Hard",
     "category": "String / Tree",
     "source": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree/"
+  },
+  "two-integer-sum": {
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "category": "Array / Hash Table",
+    "source": "https://leetcode.com/problems/two-sum/"
   }
 }
