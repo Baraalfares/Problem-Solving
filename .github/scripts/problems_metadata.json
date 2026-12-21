@@ -1449,5 +1449,11 @@
     "difficulty": "Easy",
     "category": "Array / Hash Table",
     "source": "https://leetcode.com/problems/two-sum/"
+  },
+  "subsets": {
+    "title": "Subsets",
+    "difficulty": "Medium",
+    "category": "Array / Backtracking",
+    "source": "https://leetcode.com/problems/subsets/"
   }
 }
