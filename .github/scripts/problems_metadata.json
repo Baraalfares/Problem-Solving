@@ -1491,5 +1491,11 @@
     "difficulty": "Hard",
     "category": "Hash Table / String",
     "source": "https://leetcode.com/problems/total-appeal-of-a-string/"
+  },
+  "permutations-ii": {
+    "title": "Permutations II",
+    "difficulty": "Medium",
+    "category": "Array / Backtracking",
+    "source": "https://leetcode.com/problems/permutations-ii/"
   }
 }
