@@ -1485,5 +1485,11 @@
     "difficulty": "Medium",
     "category": "Array / Backtracking",
     "source": "https://leetcode.com/problems/subsets-ii/"
+  },
+  "total-appeal-of-a-string": {
+    "title": "Total Appeal of A String",
+    "difficulty": "Hard",
+    "category": "Hash Table / String",
+    "source": "https://leetcode.com/problems/total-appeal-of-a-string/"
   }
 }
