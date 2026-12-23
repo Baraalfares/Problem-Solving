@@ -1467,5 +1467,11 @@
     "difficulty": "Medium",
     "category": "Array / Backtracking",
     "source": "https://neetcode.io/problems/combination-target-sum-ii/question"
+  },
+  "combinations": {
+    "title": "Combinations",
+    "difficulty": "Medium",
+    "category": "Backtracking",
+    "source": "https://leetcode.com/problems/combinations/"
   }
 }
