@@ -1479,5 +1479,11 @@
     "difficulty": "Medium",
     "category": "Array / Backtracking",
     "source": "https://leetcode.com/problems/permutations/"
+  },
+  "subsets-ii": {
+    "title": "Subsets II",
+    "difficulty": "Medium",
+    "category": "Array / Backtracking",
+    "source": "https://leetcode.com/problems/subsets-ii/"
   }
 }
