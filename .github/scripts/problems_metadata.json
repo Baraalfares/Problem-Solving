@@ -1473,5 +1473,11 @@
     "difficulty": "Medium",
     "category": "Backtracking",
     "source": "https://leetcode.com/problems/combinations/"
+  },
+  "permutations": {
+    "title": "Permutations",
+    "difficulty": "Medium",
+    "category": "Array / Backtracking",
+    "source": "https://leetcode.com/problems/permutations/"
   }
 }
