@@ -117,7 +117,7 @@ LeetCode and NeetCode solutions, organized by difficulty and problem pattern.
 | 92 | [Sentence Similarity](<Data Structures & Algorithms/sentence-similarity>) | Hash Set / Map | [C++](<Data Structures & Algorithms/sentence-similarity/submission-0.cpp>) |
 | 93 | [Set Mismatch](<Data Structures & Algorithms/set-mismatch>) | Array / Hash Table | [C++](<Data Structures & Algorithms/set-mismatch/submission-3.cpp>) |
 | 94 | [Single-Row Keyboard](<Data Structures & Algorithms/single-row-keyboard>) | Hash Map / String | [C++](<Data Structures & Algorithms/single-row-keyboard/submission-0.cpp>) |
-| 95 | [Sort Array By Parity](<Data Structures & Algorithms/sort-array-by-parity>) | Array / Two Pointers | [C++](<Data Structures & Algorithms/sort-array-by-parity/submission-0.cpp>) |
+| 95 | [Sort Array By Parity](<Data Structures & Algorithms/sort-array-by-parity>) | Array / Two Pointers | [C++](<Data Structures & Algorithms/sort-array-by-parity/submission-1.cpp>) |
 | 96 | [Special Array I](<Data Structures & Algorithms/special-array-i>) | Array | [C++](<Data Structures & Algorithms/special-array-i/submission-0.cpp>) |
 | 97 | [Sqrt(x)](<Data Structures & Algorithms/sqrtx>) | Math / Binary Search | [C++](<Data Structures & Algorithms/sqrtx/submission-1.cpp>) |
 | 98 | [Squares of a Sorted Array](<Data Structures & Algorithms/squares-of-a-sorted-array>) | Array / Two Pointers | [C++](<Data Structures & Algorithms/squares-of-a-sorted-array/submission-0.cpp>) |
