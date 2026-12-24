@@ -1557,5 +1557,11 @@
     "difficulty": "Medium",
     "category": "Array / Depth-First Search",
     "source": "https://leetcode.com/problems/number-of-islands/"
+  },
+  "count-number-of-islands": {
+    "title": "Count Number of Islands",
+    "difficulty": "Medium",
+    "category": "Matrix / Depth-First Search",
+    "source": "https://leetcode.com/problems/number-of-islands/"
   }
 }
