@@ -1497,5 +1497,11 @@
     "difficulty": "Medium",
     "category": "Array / Backtracking",
     "source": "https://leetcode.com/problems/permutations-ii/"
+  },
+  "generate-parentheses": {
+    "title": "Generate Parentheses",
+    "difficulty": "Medium",
+    "category": "String / Dynamic Programming",
+    "source": "https://leetcode.com/problems/generate-parentheses/"
   }
 }
