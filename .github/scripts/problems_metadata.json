@@ -1503,5 +1503,11 @@
     "difficulty": "Medium",
     "category": "String / Dynamic Programming",
     "source": "https://leetcode.com/problems/generate-parentheses/"
+  },
+  "word-search": {
+    "title": "Word Search",
+    "difficulty": "Medium",
+    "category": "Array / String",
+    "source": "https://leetcode.com/problems/word-search/"
   }
 }
