@@ -1533,5 +1533,11 @@
     "difficulty": "Medium",
     "category": "Hash Table / String",
     "source": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
+  },
+  "combinations-of-a-phone-number": {
+    "title": "Combinations of a Phone Number",
+    "difficulty": "Medium",
+    "category": "String / Backtracking",
+    "source": "https://leetcode.com/problems/letter-combinations-of-a-phone-number/"
   }
 }
