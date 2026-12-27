@@ -1510,6 +1510,12 @@
     "category": "Array / String",
     "source": "https://leetcode.com/problems/word-search/"
   },
+  "search-for-word": {
+    "title": "Search For Word",
+    "difficulty": "Medium",
+    "category": "Matrix / Backtracking",
+    "source": "https://leetcode.com/problems/word-search/"
+  },
   "letter-tile-possibilities": {
     "title": "Letter Tile Possibilities",
     "difficulty": "Medium",
