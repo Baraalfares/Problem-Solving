@@ -1509,5 +1509,11 @@
     "difficulty": "Medium",
     "category": "Array / String",
     "source": "https://leetcode.com/problems/word-search/"
+  },
+  "letter-tile-possibilities": {
+    "title": "Letter Tile Possibilities",
+    "difficulty": "Medium",
+    "category": "Hash Table / String",
+    "source": "https://leetcode.com/problems/letter-tile-possibilities/"
   }
 }
