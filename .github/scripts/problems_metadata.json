@@ -1545,5 +1545,11 @@
     "difficulty": "Easy",
     "category": "Array / Depth-First Search",
     "source": "https://leetcode.com/problems/island-perimeter/"
+  },
+  "flood-fill": {
+    "title": "Flood Fill",
+    "difficulty": "Easy",
+    "category": "Array / Depth-First Search",
+    "source": "https://leetcode.com/problems/flood-fill/"
   }
 }
