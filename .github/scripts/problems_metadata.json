@@ -1551,5 +1551,11 @@
     "difficulty": "Easy",
     "category": "Array / Depth-First Search",
     "source": "https://leetcode.com/problems/flood-fill/"
+  },
+  "number-of-islands": {
+    "title": "Number of Islands",
+    "difficulty": "Medium",
+    "category": "Array / Depth-First Search",
+    "source": "https://leetcode.com/problems/number-of-islands/"
   }
 }
