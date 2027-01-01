@@ -1569,5 +1569,11 @@
     "difficulty": "Medium",
     "category": "Array / Depth-First Search",
     "source": "https://leetcode.com/problems/max-area-of-island/"
+  },
+  "find-champion-ii": {
+    "title": "Find Champion II",
+    "difficulty": "Medium",
+    "category": "Graph Theory",
+    "source": "https://leetcode.com/problems/find-champion-ii/"
   }
 }
