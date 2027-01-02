@@ -1575,5 +1575,11 @@
     "difficulty": "Medium",
     "category": "Graph Theory",
     "source": "https://leetcode.com/problems/find-champion-ii/"
+  },
+  "maximum-number-of-fish-in-a-grid": {
+    "title": "Maximum Number of Fish in a Grid",
+    "difficulty": "Medium",
+    "category": "Array / Depth-First Search",
+    "source": "https://leetcode.com/problems/maximum-number-of-fish-in-a-grid/"
   }
 }
